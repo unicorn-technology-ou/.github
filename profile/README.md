@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./unicorn-tech-logo.png" alt="Unicorn Tech" width="600">
+  <img src="./Unicorn%20Logo-05.png" alt="Unicorn Tech" width="600">
 </p>
 
 <h3 align="center">AI voice agents for small and mid-sized businesses</h3>
